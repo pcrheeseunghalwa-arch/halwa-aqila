@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #DDDDDD;
+    padding: 40px 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.wrapper {
+    width: 950px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.header {
+    background: #80ddf7;
+    height: 60px;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo { height: 45px; }
+
+.menu { display: flex; list-style: none; gap: 20px; }
+
+.menu a { color: white; text-decoration: none; font-weight: bold; }
+
+/* BANNER */
+.slider-heeseung, .slider-heeseung img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+/* KONTEN SEJAJAR */
+.content {
+    display: flex;
+    padding: 30px; /* Memberi jarak dalam agar teks lurus lurus */
+    gap: 30px;
+}
+
+#daftar-artikel { flex: 2; }
+
+#sidebar { 
+    flex: 1; 
+    background: #f9f9f9; 
+    padding: 20px; 
+    border-radius: 8px; 
+    height: fit-content; 
+}
+
+.artikel {
+    display: flex;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.artikel img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.artikel-text { flex: 1; }
+
+.artikel h1 { font-size: 18px; margin-bottom: 5px; }
+
+#footer {
+    background: #252b2c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}

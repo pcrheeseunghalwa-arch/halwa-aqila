@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Markup - Lee Heeseung</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="header">
+        <img src="Logo.PNG.png" class="logo" alt="Logo">
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Berita</a></li>
+            <li><a href="#">Profil</a></li>
+        </ul>
+        <input type="text" class="search" placeholder="Search...">
+    </div>
+
+    <div class="slider-heeseung">
+        <div><img src="heeseung.jpg"></div>
+        <div><img src="enhypen3.jpg.jpg"></div>
+        <div><img src="heeseung2.jpg.jpg"></div>
+    </div>
+
+    <div class="content">
+        <div id="daftar-artikel">
+            <div class="artikel">
+                <img src="heeseung4.jpg.jpg" alt="Gambar Artikel" />
+                <div class="artikel-text">
+                    <h1>Kepergian Heeseung membuat para fans sedih</h1>
+                    <small>Apr 14, 2026 | Views : 9,156,916</small>
+                    <p>Kepergian Heeseung mengejutkan banyak penggemar (ENGENE), namun banyak juga yang mendukung langkah barunya sebagai solois.</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+            <div class="artikel">
+    <img src="enhypen3.jpg.jpg" alt="Gambar Artikel" />
+    <div class="artikel-text">
+        <h1>Lee Heeseung Soloist</h1>
+        <small>Maret 20, 2026 | Views : 5,500,000</small>
+        <p>Lee Heeseung resmi keluar dari ENHYPEN untuk karier solo dan fokus pada produksi musiknya sendiri.</p>
+        <a href="#">Watch This</a>
+    </div>
+</div>
+            <div class="artikel">
+                <img src="Enhypen2.jpg.jpg" alt="Gambar Artikel" />
+                <div class="artikel-text">
+                    <h1>Lee Heeseung dikabarkan keluar dari ENHYPEN</h1>
+                    <small>Maret 10, 2026 | Views : 2,880,604</small>
+                    <p>Lee Heeseung, salah satu member utama ENHYPEN, dikabarkan keluar dari grup. Kabar ini mengejutkan banyak penggemar.</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="sidebar">
+            <h2>Who i'am?</h2>
+            <p>Lee Heeseung adalah penyanyi asal Korea Selatan yang dikenal sebagai vokalis utama ENHYPEN.</p>
+            <h2>Kategori</h2>
+            <ul class="kategori-list">
+                <li><a href="#">HTML dan CSS</a></li>
+                <li><a href="#">Javascript</a></li>
+                <li><a href="#">Berita</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="footer">
+        <p>Artikel Lee Heeseung by Halwa</p>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+<script>
+    $(document).ready(function(){
+        $('.slider-heeseung').slick({
+            autoplay: true,
+            autoplaySpeed: 1500,
+            dots: true,
+            arrows: false,
+            infinite: true,
+            fade: true
+        });
+    });
+</script>
+
+</body>
+</html>
